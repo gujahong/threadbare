@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1084 213" role="img" aria-label="THREADBARE">
+<defs>
+ <linearGradient id="gold" x2=".013" y2="1">
+  <stop stop-color="#fbebc6"/><stop offset=".18" stop-color="#f3ce89"/><stop offset=".42" stop-color="#fff4d2"/>
+  <stop offset=".66" stop-color="#e1b169"/><stop offset=".77" stop-color="#bb7e38"/><stop offset=".96" stop-color="#ffe0a1"/><stop offset="1" stop-color="#edbb6b"/>
+ </linearGradient>
+ <linearGradient id="silk" x2=".13" y2="1">
+  <stop stop-color="#7f152c"/><stop offset=".38" stop-color="#ed6043"/><stop offset=".8" stop-color="#aa2e36"/><stop offset="1" stop-color="#531524"/>
+ </linearGradient>
+ <filter id="foil" x="-3%" y="-6%" width="106%" height="112%">
+  <feTurbulence type="fractalNoise" baseFrequency=".48 .76" numOctaves="3" seed="791" result="y"/>
+  <feColorMatrix in="y" values=".21 .21 .21 0 .17 .19 .19 .19 0 .12 .16 .16 .16 0 .08 0 0 0 .40 0" result="m"/>
+  <feComposite in="m" in2="SourceGraphic" operator="in" result="h"/>
+  <feBlend in="h" in2="SourceGraphic" mode="multiply"/>
+ </filter>
+ <path id="T" d="M0 0C18 5 88 5 107 0L103 35H100Q98 12 81 12H63V129Q63 144 80 145V149L27 153V149Q45 147 45 130V12H25Q9 12 3 35H0Z"/>
+ <path id="H" d="M0 0H48V3Q34 4 34 16V52H75V16Q75 4 62 3V0H109V3Q94 4 94 16V110Q94 122 109 123V126H62V123Q75 122 75 110V61H34V110Q34 122 48 123V126H0V123Q15 122 15 110V16Q15 4 0 3Z"/>
+ <path id="R" fill-rule="evenodd" d="M0 0H45C86 0 94 25 86 45Q80 60 61 64Q68 67 75 79C93 110 96 121 115 126V129C83 128 80 124 64 97L49 71Q46 66 34 66V109Q34 122 49 123V126H0V123Q15 122 15 109V16Q15 4 0 3ZM34 7V59Q59 61 65 48C74 25 65 6 45 7Z"/>
+ <path id="E" d="M0 0H81L83 29H80Q76 8 59 8H34V53H59Q72 53 73 38H76V77H73Q72 61 59 61H34V105Q34 118 43 118H61Q79 118 87 94H90L85 126H0V123Q15 122 15 109V16Q15 4 0 3Z"/>
+ <path id="A" fill-rule="evenodd" d="M0 123Q12 122 17 109L57 -5H61L98 109Q102 120 115 123V126H66V123Q81 122 77 110L69 85H35L26 110Q22 123 37 123V126H0ZM38 77H66L53 33Z"/>
+ <path id="D" fill-rule="evenodd" d="M0 0H43C85 -2 106 24 106 61Q106 126 44 126H0V123Q15 122 15 110V16Q15 4 0 3ZM34 8V106Q34 119 45 119Q84 119 84 64Q84 5 34 8Z"/>
+ <path id="B" fill-rule="evenodd" d="M0 0H47C89 0 105 39 66 56C113 65 102 126 54 126H0V123Q15 122 15 109V16Q15 4 0 3ZM34 7V54H46C74 54 73 7 45 7ZM34 61V106Q34 119 46 119C86 119 82 61 47 61Z"/>
+ <g id="type" fill-rule="evenodd">
+  <use href="#T" x="15" y="15"/>
+  <use href="#H" transform="translate(124 25) scale(1 1.074)"/>
+  <use href="#R" transform="translate(238 28) scale(1 1.012)"/>
+  <use href="#E" transform="translate(348 30) scale(.985 .975)"/>
+  <use href="#A" transform="translate(435 30) scale(.958 .968)"/>
+  <use href="#D" transform="translate(547 30) scale(.955 .968)"/>
+  <use href="#B" transform="translate(657 30) scale(.986 .975)"/>
+  <use href="#A" transform="translate(751 29) scale(.98 .996)"/>
+  <use href="#R" transform="translate(869 25) scale(.975 1.07)"/>
+  <use href="#E" transform="translate(972 19) scale(1.09 1.18)"/>
+ </g>
+</defs>
+<use href="#type" fill="#250d0a" stroke="#140b0c" stroke-width="6" transform="translate(1 5)"/>
+<use href="#type" fill="#713816" stroke="#633313" stroke-width="2" transform="translate(0 3)"/>
+<use href="#type" fill="url(#gold)" stroke="#ffebbe" stroke-width="1.1" filter="url(#foil)"/>
+<g fill="none" stroke-linecap="round">
+ <path d="M24 183Q135 201 243 174C359 146 447 212 546 177C625 149 672 180 751 181S951 139 1038 190" stroke="#160b10" stroke-width="7" opacity=".6"/>
+ <path d="M24 183Q135 201 243 174C359 146 447 212 546 177C625 149 672 180 751 181S951 139 1038 190" stroke="url(#silk)" stroke-width="4"/>
+ <path d="M24 182Q135 200 243 173C359 145 447 211 546 176C625 148 672 179 751 180S951 138 1038 189" stroke="#ff9470" stroke-dasharray="1 5" opacity=".83" stroke-width="1.35"/>
+ <path d="M318 199L600 169C622 166 624 179 603 181Z" fill="url(#gold)" stroke="#efce95" stroke-width="1.2"/>
+ <path d="M566 178L604 174" stroke="#5c2c15" stroke-width="4.5"/>
+ <path d="M571 177C599 211 673 200 699 186" stroke="url(#silk)" stroke-width="4"/>
+ <path d="M238 176q-31-9-37-3m10 9q14-17 24-18m617 7q14-7 34 3m-3-11q-11 3-24 14" stroke="#f5c390" stroke-width="3.1"/>
+</g>
+</svg>

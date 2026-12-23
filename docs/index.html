@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#06101b">
+  <meta name="description" content="생명실이 깃든 봉제인형들의 세계. 개발 중인 싱글플레이 FPS 액션 어드벤처 THREADBARE의 플레이 영상, 3D 인형 도감과 실타래 권총을 만나 보세요.">
+  <title>THREADBARE · 스레드베어</title>
+  <link rel="canonical" href="https://gujahong.github.io/threadbare/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:site_name" content="THREADBARE">
+  <meta property="og:url" content="https://gujahong.github.io/threadbare/">
+  <meta property="og:title" content="THREADBARE · 스레드베어">
+  <meta property="og:description" content="생명실로 깨어난 봉제인형들의 세계. 시계탑 마을을 둘러보고, 3D 인형과 실타래 권총을 직접 움직여 보세요.">
+  <meta property="og:image" content="https://gujahong.github.io/threadbare/assets/town/08.webp">
+  <meta property="og:image:type" content="image/webp">
+  <meta property="og:image:width" content="1440">
+  <meta property="og:image:height" content="810">
+  <meta property="og:image:alt" content="시계탑으로 이어지는 붉은 공중다리의 야경">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="assets/mark.svg">
+  <link rel="preload" href="assets/town/08.webp" as="image" media="(min-width: 761px), (orientation: landscape)">
+  <link rel="preload" href="assets/town/08-portrait.webp" as="image" media="(max-width: 760px) and (orientation: portrait)">
+  <link rel="stylesheet" href="site.css">
+  <script defer src="assets/places.js"></script>
+  <script defer src="site.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+<svg width="0" height="0" class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+ <defs>
+  <symbol id="play" viewBox="0 0 32 32"><path d="M10 5.5 26 16 10 26.5Z" fill="currentColor" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/></symbol>
+  <symbol id="orbit" viewBox="0 0 32 32"><path d="M10 11v9l6 3 6-3v-9l-6-3Z M10 11l6 3 6-3m-6 3v9m-9.5-8c-3 1-4.5 2.6-4.5 4.5 0 3.6 6 6 14 6s14-2.4 14-6c0-1.5-1.5-3.4-4.5-4.5m-1 4.4 1-4.5 4.4-1.1"/></symbol>
+  <symbol id="arrow" viewBox="0 0 32 32"><path d="M2 16h27m-9-8 10 8-10 8M4 13l-3 3 3 3"/></symbol>
+  <symbol id="cancel" viewBox="0 0 32 32"><path d="M6 6l20 20M6 26 26 6"/></symbol>
+  <symbol id="menu" viewBox="0 0 32 32"><path d="M3 10h26M3 16h26M3 22h20"/></symbol>
+  <symbol id="expand" viewBox="0 0 32 32"><path d="M4 13V5h8M20 5h8v8M28 19v8h-8M12 27H4v-8"/></symbol>
+  <symbol id="needle" viewBox="0 0 116 40"><path d="M13 22c30 24 94-18 95-4 1 11-35 17-27 3 8-12 15-4 15-4M74 15l-57 5 57 1c12 0 11-8 0-6Z"/><path d="m8 17 4 3-4 3-4-3Z" fill="currentColor"/></symbol>
+ </defs>
+</svg>
+<header class="mast" id="mast">
+  <a class="brand" href="#top" aria-label="스레드베어 맨 위로"><img src="assets/mark.svg" alt="" width="43" height="48"><span>THREADBARE</span></a>
+  <button id="toggle-nav" class="circle small" type="button" aria-expanded="false" aria-controls="chapters" aria-label="메뉴 열기"><svg><use href="#menu"/></svg></button>
+  <nav aria-label="주요 메뉴" id="chapters">
+    <a href="#world">세계관</a><a href="#gameplay">게임플레이</a><a href="#dolls">인형 도감</a><a href="#weapon">실타래 권총</a><a href="#village">시계탑 마을</a>
+  </nav>
+  <div class="progress-label"><i></i>개발 중</div>
+</header>
+<main id="main">
+ <section class="hero" id="top" aria-label="THREADBARE 소개">
+  <div class="panorama">
+   <picture id="scene">
+    <source media="(max-width:760px) and (orientation:portrait)" srcset="assets/town/08-portrait.webp">
+    <img src="assets/town/08.webp" width="1920" height="1080" alt="오색실로 누빈 공중다리 끝, 달빛 아래 시계탑이 빛난다." fetchpriority="high">
+   </picture>
+  </div>
+  <div class="glow" aria-hidden="true"></div>
+  <div class="hero-content">
+   <div class="smallcap contour"><span>스레드베어</span></div>
+   <h1><img src="assets/wordmark.svg" alt="THREADBARE" width="1084" height="213"></h1>
+   <p class="intro">생명실로 깨어난 봉제인형들의 세계</p>
+   <p class="genre">스토리 중심의 싱글플레이 FPS 액션 어드벤처</p>
+   <div class="hero-links">
+    <button class="ribbon" type="button" data-film="reel"><svg aria-hidden="true"><use href="#play"/></svg>플레이 영상 보기</button>
+    <a href="#cast" class="line-link"><svg aria-hidden="true"><use href="#orbit"/></svg>3D 인형 도감</a>
+   </div>
+  </div>
+  <a class="down" href="#world" aria-label="세계관으로 내려가기"><span>SCROLL</span><i></i></a>
+  <div class="hero-caption">
+    <div aria-live="polite" aria-atomic="true"><strong id="hero-name">붉은 공중다리</strong><small>마을 렌더</small></div>
+    <div class="slide-controls">
+     <button type="button" class="circle prev" aria-label="이전 마을 풍경" data-slide="-1"><svg><use href="#arrow"/></svg></button>
+     <span><b id="hero-index">01</b><em></em><span id="hero-count">05</span></span>
+     <button type="button" class="circle" aria-label="다음 마을 풍경" data-slide="1"><svg><use href="#arrow"/></svg></button>
+    </div>
+  </div>
+ </section>
+ <section id="world" class="lore spread" aria-labelledby="world-h">
+   <div class="rabbit-shell">
+     <figure class="rabbit"><img data-next="assets/dolls/hero.webp" alt="붉은 목도리를 두르고 청록색 실타래를 허리에 단 토끼 인형" width="800" height="1120" loading="lazy"></figure>
+     <figure class="wrist"><img data-next="assets/dolls/loom.webp" alt="청록빛 생명실이 감긴 왼손의 장치" width="620" height="410" loading="lazy"></figure>
+   </div>
+   <div class="lore-text">
+     <div class="chapter"><span>01</span> THE WORLD</div>
+     <h2 id="world-h">무엇이 인형을<br>살아 움직이게 할까?</h2>
+     <p>천과 솜, 단추 두 알. 여기에 청록빛 <em>생명실</em>을 꿰면 인형은 눈을 뜬다. 몸을 이루는 실 가운데 생명실의 비율이 높을수록 인형은 더 강해진다.</p>
+     <p>당신은 붉은 목도리를 두른 토끼 인형이다. 한 손에는 실타래 권총을, 다른 손에는 생명실을 쥐고 시계탑 마을로 들어선다.</p>
+     <button type="button" class="arrow-link" data-film="village">마을 전경 영상 <svg aria-hidden="true"><use href="#arrow"/></svg></button>
+   </div>
+ </section>
+ <section class="filmroom scene-section" id="gameplay" aria-labelledby="gameplay-h">
+  <div class="narrow">
+   <div class="heading">
+    <div class="chapter"><span>02</span> GAMEPLAY</div>
+    <h2 id="gameplay-h">인형의 눈으로</h2>
+    <p>개발 중인 게임에서 직접 담은 장면들</p>
+   </div>
+   <div class="projector">
+    <button type="button" id="screen" data-film="melee" aria-label="광장 전투 영상 재생">
+      <img id="screen-img" data-next="assets/movies/melee.webp" alt="한꺼번에 달려드는 이불곰과 헝겊고슴도치, 토끼나방" width="1280" height="720" loading="lazy">
+      <span class="play-ring"><svg aria-hidden="true"><use href="#play"/></svg></span>
+    </button>
+    <button type="button" id="photo" class="circle" aria-label="현재 게임 화면 크게 보기"><svg aria-hidden="true"><use href="#expand"/></svg></button>
+    <div class="screen-details">
+     <div aria-live="polite" aria-atomic="true"><h3 id="screen-title">광장 전투</h3><p id="screen-copy">앞을 가로막는 이불곰과 그 틈을 파고드는 인형들.</p></div>
+     <button class="arrow-link" data-film="reel" type="button"><svg aria-hidden="true"><use href="#play"/></svg>전체 영상 <small>00:28</small></button>
+    </div>
+   </div>
+   <div class="filmstrip" role="group" aria-label="게임플레이 장면 선택"></div>
+  </div>
+ </section>
+ <section class="collection scene-section" id="dolls" aria-labelledby="dolls-h">
+   <div class="wide">
+     <div class="heading">
+       <div class="chapter"><span>03</span> THE DOLLS</div>
+       <h2 id="dolls-h">인형 도감</h2>
+       <p>네 인형을 돌려 보고 움직임을 골라 보세요.</p>
+     </div>
+     <div id="cast" class="cast" role="group" aria-label="인형 고르기">
+       <button type="button" data-doll="bear" aria-pressed="true"><img src="assets/dolls/bear-sm.webp" alt="" loading="lazy"><span>이불곰</span></button>
+       <button type="button" data-doll="hedgehog" aria-pressed="false"><img src="assets/dolls/hedgehog-sm.webp" alt="" loading="lazy"><span>헝겊고슴도치</span></button>
+       <button type="button" data-doll="moth" aria-pressed="false"><img src="assets/dolls/moth-sm.webp" alt="" loading="lazy"><span>토끼나방</span></button>
+       <button type="button" data-doll="spider" aria-pressed="false"><img src="assets/dolls/spider-sm.webp" alt="" loading="lazy"><span>단추거미</span></button>
+     </div>
+     <div class="exhibit" id="puppet">
+       <div class="showcase">
+        <img class="standin" src="assets/dolls/bear-poster.webp" alt="이불곰의 웹용 3D 모델 미리보기" width="1240" height="930" loading="lazy">
+        <div class="model"></div>
+        <div class="placard"><span class="live">모델 미리보기</span><span class="counter">01 / 04</span></div>
+        <div class="entry"><button class="start" type="button"><svg aria-hidden="true"><use href="#orbit"/></svg><span>3D로 살펴보기</span></button></div>
+        <div class="loading" role="status" hidden></div>
+        <div class="tools" hidden></div>
+       </div>
+       <article class="description">
+        <div aria-live="polite" aria-atomic="true">
+         <span class="tag">QUILT BEAR</span>
+         <h3 class="doll-name">이불곰</h3>
+         <p class="doll-desc">두껍게 말아 올린 이불이 두 앞팔이다. 목에 걸린 종이 뒤늦게 흔들릴 만큼 무겁게 바닥을 내려찍는다.</p>
+        </div>
+        <div class="motions" role="group" aria-label="3D 동작 고르기">
+         <button type="button" data-motion="idle">대기</button>
+         <button type="button" data-motion="walk">걷기</button>
+         <button type="button" data-motion="attack">내려찍기</button>
+         <button type="button" data-motion="hit">피격</button>
+         <button type="button" data-motion="death">사망</button>
+        </div>
+        <div class="timebar" hidden><button type="button" class="pause">멈춤</button><input type="range" min="0" max="1000" step="1" value="0" aria-label="동작 재생 위치"></div>
+        <p class="help">동작을 누르면 선택한 인형만 불러와요.</p>
+        <div class="proof"><button type="button" class="arrow-link live-film" data-film="bear"><svg aria-hidden="true"><use href="#play"/></svg><span>실제 전투 보기</span></button>
+         <button type="button" class="text-button still-doll">렌더 사진</button></div>
+       </article>
+     </div>
+     <small class="disclosure">웹용 모형은 게임의 관절과 동작을 바탕으로 가볍게 만들었어요. 솔기가 터지고 솜이 날리는 모습은 실제 전투 영상에서 볼 수 있어요.</small>
+   </div>
+ </section>
+ <section class="armory scene-section" id="weapon" aria-labelledby="weapon-h">
+  <div class="wide">
+   <div class="exhibit" id="firearm">
+    <div class="showcase">
+     <img class="standin" src="assets/dolls/spool-poster.webp" alt="청록색 실타래와 금색 덩굴 장식이 달린 붉은 권총의 웹용 모델" width="1240" height="930" loading="lazy">
+     <div class="model"></div>
+     <div class="placard"><span class="live">모델 미리보기</span><span class="counter">SPOOL PISTOL</span></div>
+     <div class="entry"><button class="start" type="button"><svg aria-hidden="true"><use href="#orbit"/></svg><span>3D로 살펴보기</span></button></div>
+     <div class="loading" role="status" hidden></div>
+     <div class="tools" hidden></div>
+    </div>
+    <article class="description">
+     <div class="chapter"><span>04</span> THE WEAPON</div>
+     <h2 id="weapon-h">실타래 권총</h2>
+     <p>방아쇠를 당길 때마다 총몸에 감긴 생명실이 풀린다. 여덟 발을 쏘면 걸쇠가 열리고, 빈 실타래가 튕겨 나간다.</p>
+     <div class="chamber"><div class="spans" aria-hidden="true"></div><span><b id="ammo">8</b> / 8</span></div>
+     <div class="trigger">
+       <button type="button" id="fire" class="ribbon">한 발 쏘기</button>
+       <button type="button" class="reload">장전</button>
+     </div>
+     <div class="feedback"><output aria-live="polite" id="mechanism">8발 · 장전 2초</output><button type="button" class="text-button" id="refill" hidden>처음 상태로</button></div>
+     <p class="help">한 발씩 쏘며 실타래가 풀리는 모습을 확인해 보세요.</p>
+     <div class="proof">
+      <button type="button" class="arrow-link live-film" data-film="spool"><svg aria-hidden="true"><use href="#play"/></svg>실제 사격과 장전</button>
+      <button type="button" class="text-button weapon-photo">게임 화면</button>
+     </div>
+    </article>
+   </div>
+  </div>
+ </section>
+ <section class="town scene-section" id="village" aria-labelledby="village-h">
+  <div class="wide">
+   <div class="heading">
+    <div class="chapter"><span>05</span> CLOCKTOWN</div>
+    <h2 id="village-h">시계탑 마을</h2>
+    <p>누빈 지붕과 황동 불빛 사이, 가고 싶은 곳을 골라 보세요.</p>
+   </div>
+   <div class="landmark">
+    <button type="button" class="current-photo" aria-label="선택한 마을 풍경 크게 보기"><img src="assets/town/01.webp" alt="시계탑 대광장" loading="lazy" width="1600" height="900"><span class="circle"><svg aria-hidden="true"><use href="#expand"/></svg></span></button>
+    <div class="location">
+     <div><div class="loc-index"></div><h3 aria-live="polite">시계탑 대광장</h3><small>개발 중인 마을의 Blender 렌더</small></div>
+     <div class="views" role="group" aria-label="장소 안에서 시점 선택">
+       <button type="button" aria-pressed="true">대표 풍경</button>
+       <button type="button" aria-pressed="false">2층 회랑</button>
+       <button type="button" aria-pressed="false">아치 안</button>
+     </div>
+     <div class="slide-controls"><button type="button" class="circle prev" aria-label="이전 장소" data-place="-1"><svg><use href="#arrow"/></svg></button><button type="button" class="circle" aria-label="다음 장소" data-place="1"><svg><use href="#arrow"/></svg></button></div>
+    </div>
+   </div>
+   <div id="places" role="group" aria-label="장소 선택"></div>
+   <div class="town-reel"><button class="arrow-link" type="button" data-film="bridge"><svg aria-hidden="true"><use href="#play"/></svg>공중다리에서 본 실제 게임 화면</button></div>
+  </div>
+ </section>
+</main>
+<footer class="foot">
+  <a href="#top" class="brand"><img src="assets/mark.svg" alt="" width="38" height="41">THREADBARE</a>
+  <p>개발 중인 싱글플레이 FPS 액션 어드벤처</p>
+  <a class="arrow-link" href="#top">맨 위로 <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+</footer>
+<dialog class="gallery" id="lightbox" aria-label="사진 확대">
+ <div class="film-caption">
+   <h2 id="photo-title" aria-live="polite">시계탑 마을</h2>
+   <button type="button" id="zoom-photo" class="circle" title="사진 확대" aria-label="사진 확대" aria-pressed="false"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="13" cy="13" r="9"/><path d="m20 20 9 9M8 13h10"/><path class="upright" d="M13 8v10"/></svg></button>
+   <button type="button" class="circle close" aria-label="사진 닫기"><svg><use href="#cancel"/></svg></button>
+ </div>
+ <div class="photo-frame" tabindex="0" role="group" aria-label="사진 보기. 두 손가락이나 확대 버튼으로 확대하고, 드래그나 방향키로 움직이세요.">
+  <img id="full-photo" alt="" draggable="false">
+ </div>
+ <div class="film-foot"><span id="kind"></span>
+  <div id="place-views" role="group" aria-label="장소 시점" hidden>
+   <button type="button" aria-pressed="true">대표 풍경</button>
+   <button type="button" aria-pressed="false"></button>
+   <button type="button" aria-pressed="false"></button>
+  </div>
+  <div class="slide-controls">
+  <button type="button" class="circle prev" data-photo="-1" aria-label="이전 사진"><svg><use href="#arrow"/></svg></button>
+  <button type="button" class="circle" data-photo="1" aria-label="다음 사진"><svg><use href="#arrow"/></svg></button>
+ </div></div>
+</dialog>
+<noscript><a class="arrow-link" href="assets/movies/reel.mp4">게임 영상 파일 열기</a></noscript>
+<dialog id="theater" aria-labelledby="film-title">
+ <div class="film-caption"><span class="kicker">THREADBARE</span><h2 id="film-title">게임플레이</h2><button type="button" class="circle close" aria-label="영상 닫기"><svg><use href="#cancel"/></svg></button></div>
+ <div class="film-stage">
+   <video id="film" controls playsinline muted preload="none" aria-label="개발 중인 게임의 실제 플레이 영상"></video>
+   <div class="film-issue" hidden>
+     <span role="status">영상을 불러오지 못했어요.</span>
+     <button id="film-retry" type="button">다시 재생</button>
+   </div>
+ </div>
+ <div class="film-foot">
+   <span>게임 화면 · 무음</span>
+   <div id="quality" role="group" aria-label="영상 화질">
+     <button type="button" data-resolution="432" aria-pressed="false" aria-label="432p 저용량 영상">432p</button>
+     <button type="button" data-resolution="720" aria-pressed="false" aria-label="720p 고화질 영상">720p</button>
+   </div>
+   <a id="direct" href="assets/movies/reel.mp4" target="_blank" rel="noopener">파일 열기 ↗</a>
+ </div>
+</dialog>
+</body>
+</html>
